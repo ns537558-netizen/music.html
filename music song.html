@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Example with Autoplay and Loop</title>
+  <style>
+    body{font-family:Arial,sans-serif;padding:20px;background:#f3f3f3;}
+    audio{display:block;margin:20px 0;}
+    p{max-width:600px; line-height:1.5;}
+  </style>
+</head>
+<body>
+
+  <h1>Audio Example with Autoplay and Loop</h1>
+
+  <audio controls autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <p>
+    The <code>autoplay</code> attribute allows the audio to start playing automatically as soon as the page loads. The <code>loop</code> attribute makes the audio repeat continuously until the user stops it. Users can still pause, play, or adjust volume using the <code>controls</code> provided by the audio player.
+  </p>
+
+</body>
+</html>
